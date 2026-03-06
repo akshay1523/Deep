@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^3.4.19"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.2.8",
+    "framer-motion": "^12.35.0",
+    "lucide-react": "^0.577.0"
+  }
+}
